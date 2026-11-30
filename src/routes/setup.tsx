@@ -841,7 +841,7 @@ function StepWelcome() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_55%,rgba(0,0,0,0.55)_100%)]" />
         <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/85 via-black/35 to-transparent" />
         {/* Soft orange wash from the bottom-left so the hero feels rooted in
-            the brand color rather than purely cinematic. */}
+            the brand color rather than purely carckhetic. */}
         <div
           aria-hidden
           className="absolute inset-0 mix-blend-screen opacity-50"
