@@ -1,6 +1,6 @@
 # Claude OS
 
-![Claude OS — Unlimited Power: Agentic OS with data, context, agents and automation working together](doc/cover.png)
+![Claude OS — Unlimited Power: Agentic OS with data, context, agents and automation working together](capa/capa.png)
 
 ## O que é
 
