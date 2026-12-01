@@ -1,5 +1,3 @@
-**Idiomas:** [Português](README.pt.md)
-
 # Claude OS
 
 ![Claude OS — Unlimited Power: Agentic OS with data, context, agents and automation working together](capa/capa.png)
